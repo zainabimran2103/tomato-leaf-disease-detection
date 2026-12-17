@@ -1,6 +1,9 @@
 
 # Tomato Leaf Disease Detection Using Deep Learning
-
+## Group Members
+- Zainab Imran
+- Muhammad Zaka
+- Muhammad Sher
 ## Project Overview
 This project focuses on preparing a tomato leaf image dataset for multi-class disease classification using deep learning. It includes exploratory data analysis (EDA), data cleaning, preprocessing, feature analysis, and baseline classification.
 
